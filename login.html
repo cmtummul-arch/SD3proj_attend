@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+    <section id="login" class="flex-grow-1 d-flex align-items-center justify-content-center section-padding">
+        <div class="container">
+            <h2 class="text-center mb-5 text-primary">Login</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <div class="card p-4 shadow-lg">
+                        <div class="card-body">
+                            <h5 class="card-title text-center mb-4">Login</h5>
+                            <form id="loginForm">
+                                <div class="mb-3">
+                                    <label for="idInput" class="form-label">ID No</label>
+                                    <input type="text" class="form-control" id="idInput" placeholder="Insert Your ID">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="passwordInput" class="form-label">Password</label>
+                                    <input type="password" class="form-control" id="passwordInput" placeholder="Insert password">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="loginType" class="form-label">Login</label>
+                                    <select id="loginType" class="form-select">
+                                        <option selected>Student</option>
+                                        <option>Faculty</option>
+                                    </select>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-primary">Login</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="login.js"></script>
+</body>
+</html>

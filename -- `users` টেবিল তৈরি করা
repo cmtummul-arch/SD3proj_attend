@@ -1,0 +1,25 @@
+-- `users` টেবিল তৈরি করা
+-- এটি লগইন তথ্যের জন্য ব্যবহৃত হবে।
+CREATE TABLE users (
+    id VARCHAR(50) PRIMARY KEY,
+    password VARCHAR(255) NOT NULL,
+    user_type ENUM('Student', 'Faculty') NOT NULL
+);
+
+-- `attendance` টেবিল তৈরি করা
+-- এটি অ্যাটেনডেন্স রেকর্ড সংরক্ষণের জন্য ব্যবহৃত হবে।
+CREATE TABLE attendance (
+    record_id INT AUTO_INCREMENT PRIMARY KEY,
+    timestamp DATETIME NOT NULL,
+    department VARCHAR(100),
+    faculty VARCHAR(100),
+    course VARCHAR(100),
+    section VARCHAR(10),
+    image_file VARCHAR(255),
+    status VARCHAR(50)
+);
+
+-- ঐচ্ছিক: কিছু ডামি ডেটা যোগ করা যাতে আপনি লগইন পরীক্ষা করতে পারেন
+INSERT INTO users (id, password, user_type) VALUES
+('student101', 'password123', 'Student'),
+('faculty202', 'password123', 'Faculty');
